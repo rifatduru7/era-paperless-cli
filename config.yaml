@@ -1,0 +1,38 @@
+# Era Cloud DMS Monitor Configuration
+
+api:
+  url: "http://172.50.1.10:8080/api/"
+  token: ""
+  timeout: 30
+  verify_ssl: true
+  version: 5
+
+refresh:
+  dashboard: 5        # seconds
+  tasks: 5
+  logs: 3
+  auto_scroll: true
+
+display:
+  theme: "dark"       # dark, light, auto
+  color_scheme: "default"  # default, monokai, solarized
+  items_per_page: 50
+  date_format: "%Y-%m-%d %H:%M:%S"
+  show_ids: true
+
+notifications:
+  task_failed: true
+  error_log: true
+  daily_report: false
+  sound: false
+
+cache:
+  enabled: true
+  ttl: 300            # seconds
+  max_size: 100       # MB
+
+logging:
+  level: "INFO"       # DEBUG, INFO, WARNING, ERROR
+  file: "ecm.log"
+  max_size: 10        # MB
+  backup_count: 5

@@ -1,0 +1,18 @@
+# Era Cloud DMS Monitor - Development Dependencies
+
+# Testing
+pytest>=8.3.4
+pytest-asyncio>=0.24.0
+pytest-cov>=6.0.0
+pytest-mock>=3.14.0
+
+# Linting
+ruff>=0.8.4
+mypy>=1.13.0
+
+# Build
+build>=1.2.2
+twine>=5.1.1
+
+# PyInstaller (for executables)
+pyinstaller>=6.11.1

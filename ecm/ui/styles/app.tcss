@@ -1,0 +1,209 @@
+/* Era Cloud DMS Monitor - Minimal Textual CSS Theme */
+
+Screen {
+    background: #111c21;
+    color: #e2e8f0;
+}
+
+/* Stats Cards */
+.stats-card {
+    background: #1b2b32;
+    padding: 1 2;
+    margin: 0 1 1 0;
+    height: auto;
+    min-width: 20;
+}
+
+.stats-card-title {
+    text-style: bold;
+    color: #94a3b8;
+    margin-bottom: 1;
+}
+
+.stats-card-value {
+    text-style: bold;
+    color: #28aae2;
+}
+
+/* Data Tables */
+DataTable {
+    background: #1b2b32;
+    height: 100%;
+}
+
+/* Section Headers */
+.section-header {
+    text-style: bold;
+    color: #28aae2;
+    margin-bottom: 1;
+    padding: 0 1;
+}
+
+/* Task Status Colors */
+.status-pending {
+    color: #fbbf24;
+}
+
+.status-running {
+    color: #28aae2;
+}
+
+.status-success {
+    color: #4ade80;
+}
+
+.status-error {
+    color: #ef4444;
+}
+
+/* Log Level Colors */
+.log-debug {
+    color: #94a3b8;
+}
+
+.log-info {
+    color: #4ade80;
+}
+
+.log-warning {
+    color: #fbbf24;
+}
+
+.log-error {
+    color: #ef4444;
+}
+
+/* Buttons */
+Button {
+    background: #28aae2;
+    color: #e2e8f0;
+    padding: 0 2;
+    min-width: 10;
+}
+
+Button:hover {
+    background: #1b9bcf;
+}
+
+Button:focus {
+    text-style: bold;
+}
+
+/* Input fields */
+Input {
+    background: #1b2b32;
+    padding: 0 1;
+}
+
+Input:focus {
+    text-style: bold;
+}
+
+/* Loading indicator */
+LoadingIndicator {
+    background: transparent;
+    color: #28aae2;
+}
+
+/* Containers */
+.container {
+    background: #1b2b32;
+    padding: 1;
+    margin: 1;
+}
+
+.container-title {
+    text-style: bold;
+    color: #28aae2;
+    margin-bottom: 1;
+}
+
+/* Horizontal Rule */
+Rule {
+    color: #94a3b8;
+    margin: 1 0;
+}
+
+/* Stat boxes */
+.stat-box {
+    background: #1b2b32;
+    padding: 1;
+    margin: 0 1;
+}
+
+.stat-label {
+    color: #94a3b8;
+}
+
+.stat-value {
+    text-style: bold;
+    color: #28aae2;
+}
+
+/* Task stat */
+.task-stat {
+    background: #1b2b32;
+    padding: 1;
+    margin: 0 1;
+}
+
+/* Tag stat */
+.tag-stat {
+    background: #1b2b32;
+    padding: 1;
+    margin: 0 1;
+}
+
+/* List container */
+.list-container {
+    background: #1b2b32;
+    margin: 0 1;
+}
+
+/* Form elements */
+.form-row {
+    height: 3;
+    padding: 0 1;
+}
+
+.form-label {
+    width: 15;
+}
+
+.setting-row {
+    height: 3;
+    padding: 0 1;
+}
+
+.setting-label {
+    width: 20;
+}
+
+/* Settings section */
+.settings-section {
+    padding: 1;
+    background: #1b2b32;
+    margin: 1;
+}
+
+/* Filter bar */
+#filter-bar {
+    height: 3;
+    padding: 0 1;
+    background: #1b2b32;
+}
+
+.filter-label {
+    width: 10;
+    padding: 0 1;
+}
+
+/* Select widget */
+Select {
+    background: #1b2b32;
+}
+
+/* Switch widget */
+Switch {
+    background: #1b2b32;
+}
